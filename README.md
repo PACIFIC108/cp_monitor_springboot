@@ -58,18 +58,7 @@ winget install Apache.Maven
 ### Step 2: Configure Environment Variables
 Create a `.env` file in this directory (or use the one in the parent `Backend` folder). Spring Boot will read environment values automatically.
 
-Required configurations:
-```properties
-PORT=3000
-MONGO_URI=mongodb://127.0.0.1:27017/cp_submission_monitor
-JWT_SECRET=replace-with-a-long-random-secret-at-least-256-bits-long
-CLIENT_URL=http://localhost:5173
-CLIENT_ID=your-codeforces-oauth-client-id
-CLIENT_SECRET=your-codeforces-oauth-client-secret
-CF_REDIRECT_URI=http://localhost:3000/api/auth/callback
-CF_ISSUER=https://codeforces.com
-CROSS_SITE_COOKIES=false
-```
+
 
 ### Step 3: Run the Application
 From the `JavaBackend` directory, compile and run the application:
